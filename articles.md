@@ -239,4 +239,6 @@
 239. [Statistical mechanics for networks of real neurons | Rev. Mod. Phys. (2025)](https://journals.aps.org/rmp/abstract/10.1103/jcrn-3nrc)  
 240. [Spin-glass dynamics: Experiment, theory, and simulation | Rev. Mod. Phys. (2025)](https://journals.aps.org/rmp/abstract/10.1103/ctp2-zwyr)  
 241. [Field theories and quantum methods for stochastic reaction-diffusion systems | Rev. Mod. Phys. (2026)](https://journals.aps.org/rmp/abstract/10.1103/9qlw-gyd7)
+242. [Radiation forces and torques in optics and acoustics | Rev. Mod. Phys. (2026)](https://journals.aps.org/rmp/abstract/10.1103/7zdw-p26g)
+243. [Colloquium: What do we mean by ‘active matter’? | Rev. Mod. Phys. (2026)](https://journals.aps.org/rmp/abstract/10.1103/wd4f-q7kv)
 
